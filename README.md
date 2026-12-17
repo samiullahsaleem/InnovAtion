@@ -28,6 +28,7 @@ Browse our ever-growing list of tools below!
 | **Copy.ai**           | AI-driven content generator for marketing copy.                               | [Visit](https://www.copy.ai/) |  
 | **Jasper**            | AI content platform for creating blogs, ads, and social media posts.          | [Visit](https://www.jasper.ai/) |  
 | **Synthesia**         | AI video generation platform for creating professional videos.                | [Visit](https://www.synthesia.io/) |  
+| **SpokesX**           | AI spokesperson video creation and marketing workspace with reusable AI actors, pre-run credit quotes, and free browser planning tools. | [Visit](https://www.spokesx.com/) |  
 | **DALL·E 2**          | OpenAI's AI system for generating realistic images from textual descriptions. | [Visit](https://openai.com/dall-e-2/) |  
 | **Grammarly**         | AI-powered writing assistant for grammar and spell checking.                  | [Visit](https://www.grammarly.com/) |  
 | **Lumen5**            | AI video creation platform that turns text content into engaging videos.      | [Visit](https://lumen5.com/) |  

@@ -197,6 +197,7 @@ Browse our ever-growing list of tools below!
 | **Mutiny**                | AI platform for website personalization to convert more leads.             | [Visit](https://www.mutinyhq.com/) |  
 | **Pulse**                 | AI-moderated market research platform that runs customer interviews at scale. | [Visit](https://pulsecorp.co) |  
 | **deed.page**             | Hosting for AI agents: an agent publishes the HTML or folder it built to a live HTTPS link with one request or through MCP, no signup. | [Visit](https://deed.page/) |
+| **Health Vietnam**        | Free 15-language health directory (CC BY 4.0), 41 clinical & nutrition tools (16 core WHO Asia-Pacific calculators), 5 installable `SKILL.md` agent skills, and zero-auth Remote MCP. | [Visit](https://github.com/healthvietnam/healthvietnam.com) |
 
 
 

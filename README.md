@@ -145,6 +145,7 @@ Browse our ever-growing list of tools below!
 | **Boosted by Lightricks** | AI-powered video creation app for small businesses and entrepreneurs.         | [Visit](https://boosted.lightricks.com/) |  
 | **Visme**                 | AI-powered design tool for presentations, infographics, and visuals.         | [Visit](https://www.visme.co/) |  
 | **ChartMogul**            | AI-driven analytics platform for SaaS businesses.                            | [Visit](https://chartmogul.com/) |  
+| **Improvado AI Agent** | AI assistant for marketing teams to analyze connected advertising, analytics and CRM data, visualize results and schedule reports. | [Visit](https://improvado.io/products/ai-agent) |  
 | **People.ai**             | AI platform for revenue operations and sales analytics.                      | [Visit](https://www.people.ai/) |  
 | **Aiva**                  | AI music composition tool for creating original soundtracks.                 | [Visit](https://www.aiva.ai/) |  
 | **Soundraw**              | AI music generator for creating royalty-free tracks.                        | [Visit](https://soundraw.io/) |  

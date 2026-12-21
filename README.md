@@ -41,6 +41,7 @@ Browse our ever-growing list of tools below!
 | **AI Dungeon**        | AI-generated text adventure game for creating and exploring stories.          | [Visit](https://play.aidungeon.io/) |  
 | **Auferet**        | AI game master for solo text adventures and tabletop RPGs that remembers your story and reads your own uploaded lore. | [Visit](https://auferet.com/) |
 | **Artbreeder**        | AI tool for creating and editing images using machine learning.               | [Visit](https://www.artbreeder.com/) |  
+| **Seedream MCP** | Edit reference images or extract positioned transparent layers for a design handoff through a metered API. | [Visit](https://github.com/AceDataCloud/SeedreamMCP) |
 | **Talk to Books**     | Google’s AI experiment to explore ideas and discover books through dialogue.  | [Visit](https://books.google.com/talktobooks/) |  
 | **Socratic by Google**| AI-powered educational app to help students with homework questions.          | [Visit](https://socratic.org/) |  
 | **Elicit**            | AI research assistant that helps with literature review and research synthesis. | [Visit](https://elicit.org/) |  

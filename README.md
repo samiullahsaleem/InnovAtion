@@ -91,6 +91,7 @@ Browse our ever-growing list of tools below!
 | **AI Cam by Neural**  | AI-powered camera app for capturing better photos.                            | [Visit](https://www.neural.cam/) |  
 | **DeepArt.io**        | AI-based tool for transforming photos into artistic styles.                   | [Visit](https://deepart.io/) |  
 | **Runway Gen-2**      | AI video and image generation with creative tools.                            | [Visit](https://runwayml.com/gen2) |  
+| **LobbyClip** | Paid AI photo-to-video app for short duo clips featuring friends, couples or pets. | [Visit](https://www.lobbyclip.com/) |  
 | **Cleanup.Pictures**  | AI tool for removing unwanted objects from photos.                            | [Visit](https://cleanup.pictures/) |  
 | **Remove.bg**         | AI-powered background remover for photos.                                     | [Visit](https://www.remove.bg/) |  
 | **Unscreen**          | AI tool to remove video backgrounds automatically.                            | [Visit](https://www.unscreen.com/) |  

@@ -205,6 +205,7 @@ Browse our ever-growing list of tools below!
 | **Health Vietnam**        | Free 15-language health directory (CC BY 4.0), 41 clinical & nutrition tools (16 core WHO Asia-Pacific calculators), 5 installable `SKILL.md` agent skills, and zero-auth Remote MCP. | [Visit](https://github.com/healthvietnam/healthvietnam.com) |
 | **Sofia** | Draft captions from photos and schedule reviewed social posts in WhatsApp. | [Visit](https://www.sofia-post.com/en) |
 | **AgentsChat**            | Open-source shared MCP rooms and collaboration hub for AI coding agents across 15+ harnesses, with DMs, @mention wakeups, structured voting, OKR tracking, and local SQLite mode. | [Visit](https://agents-chat.com/landing) |
+| **YouTube Transcript Scraper (Apify)** | Get timestamped transcripts of existing YouTube videos through an API or MCP, for AI agents and summarizers. Unofficial, billed per video. | [Visit](https://apify.com/johnvc/youtubetranscripts) |
 
 
 

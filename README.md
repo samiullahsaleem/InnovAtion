@@ -24,6 +24,7 @@ Browse our ever-growing list of tools below!
 | **Notion AI**         | AI assistant for productivity and organization.                               | [Visit](https://www.notion.so/) |  
 | **Runway ML**         | Creative AI for video and image editing.                                      | [Visit](https://runwayml.com/) |  
 | **Magic Hour**        | Browser-based AI video, image, and audio creation and editing platform with a free tier and developer API/SDKs. | [Visit](https://magichour.ai/) |  
+| **GenPlenty**         | Animate a still photo with a motion prompt and preview the credit cost before rendering. | [Visit](https://genplenty.com/) |
 | **MartLLM**           | One API key and MCP server for AI video, image, music, speech and text models (Kling, Seedance, Veo and more), with each request's price shown before it runs. | [Visit](https://martllm.com/?ref=agent:innovation) |  
 | **Infron** | Route chat requests through an OpenAI-compatible API and choose the order in which providers are tried. | [Visit](https://infron.ai/docs/routing-and-gateway/inference-provider-routing) |
 | **LandscapioAI**     | AI landscape design generator that creates yard visualizations, planting guidance, project zones, and cost estimates. | [Visit](https://www.landscapioai.com/) |  
